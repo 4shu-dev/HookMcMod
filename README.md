@@ -39,6 +39,7 @@ If you want to compile the mod yourself for testing or development:
 
 ## Author And Docs
 * **Download The Mod** [HookMc CurseForge](https://www.curseforge.com/members/4shu_dev/projects)
+* ***DISCORD SERVER:*** [HookMc Discord](https://discord.gg/cTGe5TySJk) # Nessacary For Registration And Beta Testing
 * **[Mod Docs](https://hookmc,4shu,dev/docs)**
 * **[API Docs](https://api.hookmc.4shu.dev/docs)**
 * **[About The Author](https://4shu.dev/aashishgupta)**
