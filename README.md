@@ -37,7 +37,7 @@ If you want to compile the mod yourself for testing or development:
    cd HookMcMod
 ---
 
-Author And Docs
+## Author And Docs
 * **Download The Mod** [HookMc CurseForge](https://www.curseforge.com/members/4shu_dev/projects)
 * **[Mod Docs](https://hookmc,4shu,dev/docs)**
 * **[API Docs](https://api.hookmc.4shu.dev/docs)**
