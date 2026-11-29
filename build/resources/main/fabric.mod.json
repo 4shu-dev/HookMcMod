@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "hookmc",
+  "version": "1.0-SNAPSHOT",
+  "name": "HookMC",
+  "description": "Real-time Minecraft world telemetry and instant in-game screenshot bridge.",
+  "authors": [
+    "4shu"
+  ],
+  "contact": {
+    "homepage": "https://4shu.dev",
+    "sources": "https://github.com/4shu-dev"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/hookmc/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.aashish.hookmc.client.HookmcDataGenerator"
+    ],
+    "client": [
+      "com.aashish.hookmc.client.HookmcClient"
+    ],
+    "main": [
+      "com.aashish.hookmc.Hookmc"
+    ]
+  },
+  "mixins": [
+    "hookmc.mixins.json",
+    {
+      "config": "hookmc.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "26.3"
+  }
+}

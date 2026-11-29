@@ -1,0 +1,21 @@
+/HLRP
+/help
+/hookmc
+/hookmc status
+/hookmc setkey
+/hookmc setkey AASHISH
+/hookmc setkey
+/hookmc status
+/hookmc setkey
+/hookmc status
+/hookmc setkey sese
+/hookmc status
+/hookmc clear
+/hookmc status
+/hookmc setkey sese
+/hookmc status
+/hookmc clear
+/hookmc status
+/hookmc setkey test
+/hookmc status
+/hookmc setkey hook_live_ee0d5c78d5594890820aa55b7f6eb4a6ke0kwx1tomb
