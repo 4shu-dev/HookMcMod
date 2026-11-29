@@ -1,15 +1,13 @@
-# Gradle
+# Gradle & Build
 .gradle/
 build/
 
-# Local Minecraft runtime & worlds
+# Local Minecraft runtime & saves
 run/
 
-# IDEs
+# IDEs & OS
 .idea/
 *.iml
 .vscode/
-
-# OS files
 .DS_Store
 Thumbs.db
